@@ -1,13 +1,27 @@
-# Hello Fetch
+# swift-freemealapp-fetch
 
-Thank you for providing me with this coding challenge. Please find brief documentation on how to navigate the application.
+A SwiftUI coding exercise for Fetch: an iOS app that browses recipes from [TheMealDB](https://themealdb.com) API. It opens on the Dessert list, which can be sorted by name or id, shows each meal's thumbnail, instructions and ingredients, and lets you go back to browse every category. Includes unit tests for the networking and decoding.
 
-## Meals
-Upon opening the application, you will find yourself on the "Dessert" meals list. You can sort the list by tapping in the top right "Name ^" menu button and changing "Ascending" to "Descending" or tapping "Id" instead of "Name".
+Active: 2024.
 
-## Details
-Tapping any meal in the list will navigate to details about that meal including the instructions and ingredients, as well as the name and the thumbnail for the meal. The full instructions can be viewed by pressing the "Show More >" button.
+## What's here
 
-## Categories
-You may also notice that there is a back navigation in the top left "< Categories". Tapping this will bring you to all of the meal categories for you to navigate to as well.
+| Path | What it is |
+| --- | --- |
+| `FreeMealApp-ClaytonSulby-Fetch/api/` | `FreeMealAPI` (categories, filter, lookup endpoints), a generic `Agent` and error types |
+| `FreeMealApp-ClaytonSulby-Fetch/model/` | Response DTOs and the `Ingredient` model |
+| `FreeMealApp-ClaytonSulby-Fetch/*ViewModel.swift` | View models for categories, meal lists and meal detail |
+| `FreeMealApp-ClaytonSulby-Fetch/view/` | Category list, meal list with sorting, meal detail and helper views |
+| `FreeMealApp-ClaytonSulby-FetchTests/` | Unit tests |
 
+To run it, open `FreeMealApp-ClaytonSulby-Fetch.xcodeproj` in Xcode and run it on an iOS 17.5 or later simulator. Run the tests with Product, Test.
+
+## How to use it
+
+- **Meals.** The app opens on the "Dessert" meals list. Sort it from the "Name ^" menu at the top right: switch between Ascending and Descending, or sort by Id instead of Name.
+- **Details.** Tap a meal to see its name, thumbnail, instructions and ingredients. "Show More >" shows the full instructions.
+- **Categories.** "< Categories" at the top left goes back to every meal category, and each one opens its own meal list.
+
+## Status
+
+Archived in December 2026 in a repo cleanup.
